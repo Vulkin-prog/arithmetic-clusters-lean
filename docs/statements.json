@@ -1,0 +1,522 @@
+[
+  {
+    "env": "maintheorem",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/01_introduction.tex",
+    "start": 17,
+    "end": 24,
+    "labels": [
+      "thm-main-A"
+    ],
+    "caption": "Shrinking targets with a prime-source correction",
+    "refs": [
+      "thm-L2-mask"
+    ],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 3,
+    "number": "Theorem A",
+    "sha256": "5120e783b53a2ec5fd09c139b0efae0b9b7bca92a5cff927afaed7e23b6c17d9"
+  },
+  {
+    "env": "maintheorem",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/01_introduction.tex",
+    "start": 65,
+    "end": 77,
+    "labels": [
+      "thm-main-B"
+    ],
+    "caption": "A finite environment determines the cluster law",
+    "refs": [
+      "thm-environment",
+      "thm-lattice"
+    ],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 5,
+    "number": "Theorem B",
+    "sha256": "a3f6454ed78144b2fc7f035af8f0f1241c4d50dd8642a23f3f67cbff26923353"
+  },
+  {
+    "env": "lemma",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/02_tools.tex",
+    "start": 12,
+    "end": 19,
+    "labels": [
+      "lem-poisson-intensity"
+    ],
+    "caption": "Comparing intensities",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 7,
+    "number": "Lemma 2.1",
+    "sha256": "9caaf1e0a69bdfba4469b087682c3e2a567cfc1977a8c8d7b4f2dd31703da6fe"
+  },
+  {
+    "env": "theorem",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/02_tools.tex",
+    "start": 43,
+    "end": 50,
+    "labels": [
+      "thm-interface",
+      "eq-interface"
+    ],
+    "caption": "Marked interface with approximate marginals",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 8,
+    "number": "Theorem 2.2",
+    "sha256": "0711a5742126ea3e66bf4d6c4b5c67565873a863d683c2f054f4be9a4785db86"
+  },
+  {
+    "env": "theorem",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/03_L2.tex",
+    "start": 29,
+    "end": 42,
+    "labels": [
+      "thm-L2-mask",
+      "eq-L2-mask"
+    ],
+    "caption": "Shrinking-target field on a mask",
+    "refs": [
+      "eq-H2"
+    ],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 12,
+    "number": "Theorem 3.1",
+    "sha256": "bbd6fa211356e8ebd15c0369a61058db0f840e4903d34f1ecbb1011115cfecaa"
+  },
+  {
+    "env": "lemma",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/03_L2.tex",
+    "start": 56,
+    "end": 61,
+    "labels": [
+      "lem-two-bases-classification",
+      "eq-exceptional-pair"
+    ],
+    "caption": "Failure of two disjoint bases",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 13,
+    "number": "Lemma 3.2",
+    "sha256": "cb7a8a25f6fbbe564aaaa0eb55fa9b73e5b4417e2563bffeb94332252a7bb52e"
+  },
+  {
+    "env": "lemma",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/03_L2.tex",
+    "start": 71,
+    "end": 78,
+    "labels": [
+      "lem-exceptional-pair-cost",
+      "eq-exceptional-pair-cost"
+    ],
+    "caption": "Exceptional pair cost",
+    "refs": [
+      "eq-H2",
+      "eq-exceptional-pair"
+    ],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 13,
+    "number": "Lemma 3.3",
+    "sha256": "093da545b20e571d4fd6b0bfb461c94882f0cd4b2d527fb7d678ae5fe314598f"
+  },
+  {
+    "env": "proposition",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/03_L2.tex",
+    "start": 196,
+    "end": 198,
+    "labels": [
+      "prop-Lq-sharp"
+    ],
+    "caption": "Prime-square obstruction below $L^2$",
+    "refs": [
+      "thm-L2-mask",
+      "eq-L2-intensity"
+    ],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 16,
+    "number": "Proposition 3.5",
+    "sha256": "944b22922e024753e5982d9ebb211fae8f90d7ac97257f724a6933f5f84766cd"
+  },
+  {
+    "env": "proposition",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/03_L2.tex",
+    "start": 225,
+    "end": 240,
+    "labels": [
+      "prop-correct-intensity-resolution",
+      "eq-prime-field-collisions",
+      "eq-prime-count-smoothing"
+    ],
+    "caption": "Correct prime intensities, but no sitewise Poisson approximation",
+    "refs": [
+      "eq-prime-field-collisions"
+    ],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 17,
+    "number": "Proposition 3.6",
+    "sha256": "930b894d1b65442b33120b17208cfb6a43a56f68d36776e565385b9504c6922d"
+  },
+  {
+    "env": "theorem",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/04_environment.tex",
+    "start": 44,
+    "end": 52,
+    "labels": [
+      "thm-environment",
+      "eq-finite-environment"
+    ],
+    "caption": "Retaining a finite prime environment",
+    "refs": [
+      "eq-H2-environment",
+      "thm-L2-mask"
+    ],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 19,
+    "number": "Theorem 4.1",
+    "sha256": "0b880f0e43ad079d9a8547a91a5a6ccb0b3964343023a6832790c8ebf6f5e019"
+  },
+  {
+    "env": "theorem",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/05_lattice.tex",
+    "start": 46,
+    "end": 67,
+    "labels": [
+      "thm-lattice",
+      "eq-lattice-limit",
+      "eq-lattice-masses",
+      "eq-lattice-criterion"
+    ],
+    "caption": "Classification for a fixed environment",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 22,
+    "number": "Theorem 5.1",
+    "sha256": "88c9d07899f97c0ccd348c44267e640e180416f62b9794c93b25f0c738ad4466"
+  },
+  {
+    "env": "corollary",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/05_lattice.tex",
+    "start": 188,
+    "end": 196,
+    "labels": [
+      "cor-rank-one",
+      "eq-rank-one-law"
+    ],
+    "caption": "One generating relation",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 25,
+    "number": "Corollary 5.3",
+    "sha256": "a1ce86345578cc06c1771df899122a13a5b0b232fea34835051c9b3e85b272d9"
+  },
+  {
+    "env": "theorem",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/06_rational.tex",
+    "start": 70,
+    "end": 89,
+    "labels": [
+      "thm-rational-haar",
+      "eq-rational-upper",
+      "eq-rational-lower"
+    ],
+    "caption": "Rational resonances under Haar",
+    "refs": [
+      "eq-rational-probe"
+    ],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 29,
+    "number": "Theorem 6.1",
+    "sha256": "07ed3de60ea7e64e4600042d529f323f7d2acde8c9c06669729dcf269cb4a5fa"
+  },
+  {
+    "env": "lemma",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/06_rational.tex",
+    "start": 92,
+    "end": 112,
+    "labels": [
+      "lem-class-first-active"
+    ],
+    "caption": "Class contraction and first-active marks",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 29,
+    "number": "Lemma 6.2",
+    "sha256": "01da64b108f0faa1d3f3e9173b045ce3744af156782c6fd818a8ef797cf7ef9b"
+  },
+  {
+    "env": "lemma",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/07_densities.tex",
+    "start": 12,
+    "end": 18,
+    "labels": [
+      "lem-mix-Linfty",
+      "eq-mix-Linfty"
+    ],
+    "caption": "Uniform convolution bound",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 31,
+    "number": "Lemma 7.1",
+    "sha256": "32f5c4789fd0b1aff75071748153fb96803510d17fd6509abba0fd27cda8b5d8"
+  },
+  {
+    "env": "theorem",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/07_densities.tex",
+    "start": 56,
+    "end": 74,
+    "labels": [
+      "thm-bounded",
+      "eq-bounded-rate",
+      "eq-bounded-full",
+      "eq-bounded-void"
+    ],
+    "caption": "Robustness under bounded densities",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 32,
+    "number": "Theorem 7.2",
+    "sha256": "3739dedbcca36d99f3c5e84f006a7949fde35d2756eb90d47354a1d23af24533"
+  },
+  {
+    "env": "proposition",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/07_densities.tex",
+    "start": 116,
+    "end": 124,
+    "labels": [
+      "prop-change-measure"
+    ],
+    "caption": "Prime-coordinate density",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 34,
+    "number": "Proposition 7.3",
+    "sha256": "f82d36e788efe2cdcfe88bedc790d3b512ff335f761db0881274a202ff746dee"
+  },
+  {
+    "env": "proposition",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/08_patterns.tex",
+    "start": 60,
+    "end": 67,
+    "labels": [
+      "prop-binary-profile",
+      "eq-binary-profile"
+    ],
+    "caption": "Variable-base arithmetic profile",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 35,
+    "number": "Proposition 8.2",
+    "sha256": "e3c852cfd589dd2bde5b1490523dc438f6bfea7f5dcbc3b569b08cbada986f1f"
+  },
+  {
+    "env": "lemma",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/08_patterns.tex",
+    "start": 88,
+    "end": 93,
+    "labels": [
+      "lem-integer-hosts",
+      "eq-integer-hosts"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 36,
+    "number": "Lemma 8.3",
+    "sha256": "ee526beb5e579bc093f353f458dbc07c5baf02842dab8233fe304a72e75b648b"
+  },
+  {
+    "env": "theorem",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/08_patterns.tex",
+    "start": 130,
+    "end": 142,
+    "labels": [
+      "thm-effacement",
+      "eq-erasure-theorem",
+      "eq-erasure-critical"
+    ],
+    "caption": "Controlled-erasure patterns",
+    "refs": [
+      "eq-erasure-envelope",
+      "prop-binary-profile"
+    ],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 37,
+    "number": "Theorem 8.4",
+    "sha256": "097dd10209b9fa9090f4b6cfb899e8d4dbd019091e07a6a4f97e37e8b4d5cb4f"
+  },
+  {
+    "env": "corollary",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/09_motifs.tex",
+    "start": 10,
+    "end": 17,
+    "labels": [
+      "cor-dictionary"
+    ],
+    "caption": "Complete dictionary field",
+    "refs": [
+      "thm-effacement"
+    ],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 38,
+    "number": "Corollary 9.1",
+    "sha256": "5506bfd109470a3d3edbbeac996e60873a56822a491f5c6350794cc3664e7d82"
+  },
+  {
+    "env": "lemma",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/10_deterministic.tex",
+    "start": 88,
+    "end": 95,
+    "labels": [
+      "lem-factorial-TV",
+      "eq-factorial-TV"
+    ],
+    "caption": "Factorial-moment budget",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 44,
+    "number": "Lemma 10.1",
+    "sha256": "f00def2680ec9a220b4ba21cc2ada12049120c4b119396f6bf88f15068b3e889"
+  },
+  {
+    "env": "corollary",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/10_deterministic.tex",
+    "start": 108,
+    "end": 111,
+    "labels": [
+      "cor-det-transfer"
+    ],
+    "caption": "Conditional criterion for a sign sequence",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 44,
+    "number": "Corollary 10.2",
+    "sha256": "8944d659cb4d2cb192b4b3d314b81fdbed3926b471698ac8cd56245de5a019c7"
+  },
+  {
+    "env": "proposition",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/10_deterministic.tex",
+    "start": 129,
+    "end": 140,
+    "labels": [
+      "prop-spatial-factorial",
+      "eq-spatial-transfer"
+    ],
+    "caption": "Resolution-adapted factorial transfer",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 44,
+    "number": "Proposition 10.3",
+    "sha256": "868b6338238aecb5f113c03f37cef71ce9ac557932e3fcd0113b85ca33677876"
+  },
+  {
+    "env": "proposition",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/10_deterministic.tex",
+    "start": 152,
+    "end": 164,
+    "labels": [
+      "prop-support-obstruction",
+      "eq-cell-support-obstruction",
+      "eq-det-support-obstruction"
+    ],
+    "caption": "Finite-source resolution obstruction",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 45,
+    "number": "Proposition 10.4",
+    "sha256": "a8f6e2984a137d611653d223f6818056d86090b9efff7ea9f67ed29dcf821254"
+  },
+  {
+    "env": "lemma",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/A_fenetres.tex",
+    "start": 7,
+    "end": 13,
+    "labels": [
+      "lem-Runge-fixed-power"
+    ],
+    "caption": "Split product and fixed power",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 48,
+    "number": "Lemma A.1",
+    "sha256": "bded0cd1cc64934ac0760e325aa23844bbab34deb6027de63b9a10d5040efca0"
+  },
+  {
+    "env": "lemma",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/A_fenetres.tex",
+    "start": 36,
+    "end": 46,
+    "labels": [
+      "lem-weighted-defects",
+      "eq-weighted-defects"
+    ],
+    "caption": "Weighted defects",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 49,
+    "number": "Lemma A.2",
+    "sha256": "417a37fe20249038eb69e1b96808a79c16f742ed8b4fb7cc38698db1329188ec"
+  },
+  {
+    "env": "lemma",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/B_bonferroni.tex",
+    "start": 14,
+    "end": 23,
+    "labels": [
+      "lem-bonferroni-finite",
+      "eq-bonf-finite"
+    ],
+    "caption": "Truncated transform",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 51,
+    "number": "Lemma B.1",
+    "sha256": "8cbe035a7d641848c42022a2eacce7c47a0d1afcf6ca4bd499c7a7036803be3e"
+  },
+  {
+    "env": "lemma",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/B_bonferroni.tex",
+    "start": 96,
+    "end": 103,
+    "labels": [
+      "lem-bonferroni-tail",
+      "eq-bonf-tail-asymptotic"
+    ],
+    "caption": "Abundance of prime factors in the band",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 52,
+    "number": "Lemma B.2",
+    "sha256": "0c2d591bd374ceb7eaa54de708cb3fb522c0408f4bafb7a7e3c406b7d03c69ba"
+  },
+  {
+    "env": "proposition",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/D_resolution.tex",
+    "start": 39,
+    "end": 51,
+    "labels": [
+      "prop-diameter-boundary",
+      "eq-diameter-boundary"
+    ],
+    "caption": "A diameter band reduces to the endpoints",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 57,
+    "number": "Proposition D.1",
+    "sha256": "8169e09920a7f41a6d6d84a75aa4ffd45155f53e6a3790b2a12877514036555d"
+  },
+  {
+    "env": "lemma",
+    "source": "poisson_laws_arithmetic_clusters_v1_1/sections/D_resolution.tex",
+    "start": 137,
+    "end": 146,
+    "labels": [
+      "lem-multivariate-Bonferroni",
+      "eq-multi-Bonferroni"
+    ],
+    "caption": "Finite multivariate Bonferroni bound",
+    "refs": [],
+    "pdf": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+    "page": 59,
+    "number": "Lemma D.2",
+    "sha256": "983512ff325d2242ce48894f645eeb83355efbcaf29b226c43373dfe3005b800"
+  }
+]

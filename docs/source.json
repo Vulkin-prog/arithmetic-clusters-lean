@@ -1,0 +1,25 @@
+{
+  "id": 22877400,
+  "title": "Poisson laws and arithmetic clusters for rare multiplicative patterns",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.22877400",
+  "conceptdoi": "10.5281/zenodo.22877399",
+  "publication_date": "2026-09-21",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "poisson_laws_arithmetic_clusters_v1_1_en.pdf",
+      "url": "https://zenodo.org/api/records/22877400/files/poisson_laws_arithmetic_clusters_v1_1_en.pdf/content",
+      "size": 846742,
+      "checksum": "md5:2922a88b79afc65c8deded96978096f2",
+      "sha256": "d7e059c952978aa5c9ee669f3fe5b936f8cd4e7b97319f65b5a4e3c0960425c3"
+    },
+    {
+      "filename": "poisson_laws_arithmetic_clusters_v1_1_sources.zip",
+      "url": "https://zenodo.org/api/records/22877400/files/poisson_laws_arithmetic_clusters_v1_1_sources.zip/content",
+      "size": 107950,
+      "checksum": "md5:6385c4442902dc091b1fd79b31b485f8",
+      "sha256": "5b0878dddb9f95ec1d6eee72e8397aef354b5e7370671cf505c8c0f632952b87"
+    }
+  ]
+}
