@@ -1,0 +1,19 @@
+{
+  "paper": 22877400,
+  "entry": "Proposition D.1",
+  "tex": "poisson_laws_arithmetic_clusters_v1_1/sections/D_resolution.tex",
+  "start": 39,
+  "end": 51,
+  "statement_sha256": "8169e09920a7f41a6d6d84a75aa4ffd45155f53e6a3790b2a12877514036555d",
+  "status": "strengthened",
+  "declarations": [
+    "ArithmeticClusters.even_projection",
+    "ArithmeticClusters.interior_identity",
+    "ArithmeticClusters.placements",
+    "ArithmeticClusters.contribution",
+    "ArithmeticClusters.band_bound",
+    "ArithmeticClusters.sharp",
+    "ArithmeticClusters.exchange",
+    "ArithmeticClusters.average_bound"
+  ]
+}

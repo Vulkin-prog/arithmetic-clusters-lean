@@ -1,0 +1,164 @@
+{
+  "ArithmeticClusters.G": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "def"
+  },
+  "ArithmeticClusters.G_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "theorem"
+  },
+  "ArithmeticClusters.all_equal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "theorem"
+  },
+  "ArithmeticClusters.average_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "theorem"
+  },
+  "ArithmeticClusters.band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "def"
+  },
+  "ArithmeticClusters.band_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "theorem"
+  },
+  "ArithmeticClusters.contribution": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "theorem"
+  },
+  "ArithmeticClusters.endpoints": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "def"
+  },
+  "ArithmeticClusters.evenPart": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "def"
+  },
+  "ArithmeticClusters.even_projection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "theorem"
+  },
+  "ArithmeticClusters.exchange": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "theorem"
+  },
+  "ArithmeticClusters.flat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "def"
+  },
+  "ArithmeticClusters.inside": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "def"
+  },
+  "ArithmeticClusters.interior_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "theorem"
+  },
+  "ArithmeticClusters.packet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "def"
+  },
+  "ArithmeticClusters.packet_eval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "theorem"
+  },
+  "ArithmeticClusters.placements": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "theorem"
+  },
+  "ArithmeticClusters.sharp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ArithmeticClusters.lean",
+    "kind": "theorem"
+  }
+}
